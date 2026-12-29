@@ -9,7 +9,7 @@ public class Book {
     ;
     boolean isAvailable;
 
-    public Book(String bookTitle, String author, int publicationYear, boolean isAvailable) {
+    public Book(String bookTitle, String author, int publicationYear) {
         this.bookTitle = bookTitle;
         this.author = author;
         this.publicationYear = publicationYear;
