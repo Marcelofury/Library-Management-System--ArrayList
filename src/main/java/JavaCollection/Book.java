@@ -5,7 +5,8 @@ public class Book {
 
     String bookTitle;
     String author;
-    int publicationYear;;
+    int publicationYear;
+    ;
     boolean isAvailable;
 
     public Book(String bookTitle, String author, int publicationYear, boolean isAvailable) {
@@ -19,7 +20,6 @@ public class Book {
     public String getBookTitle() {
         return bookTitle;
     }
-
 
 
     public String getAuthor() {
@@ -37,29 +37,27 @@ public class Book {
     }
 
 
-
-
-
-    public boolean checkOut(){
-        if(isAvailable){
+    public boolean checkOut() {
+        if (isAvailable) {
             isAvailable = false;
-            return true ;
+            return true;
         }
         return false;
 
     }
-    public boolean returnBook(){
-        if(!isAvailable){
+
+    public boolean returnBook() {
+        if (!isAvailable) {
             return true;
         }
         return false;
     }
 
 
-
     @Override
     public String toString() {
         return "\"" + bookTitle + "\" by " + author + " (" + publicationYear + ") - "
                 + (isAvailable ? "Available" : "Checked Out");
+    }
 }
 
